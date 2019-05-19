@@ -9,7 +9,7 @@ A padronização de codificação atendem às seguintes finalidades:
 - PascalCase ou camelCase?
 
 | Identificador | Formatação | Exemplo |
-|--|--|--|--|
+| ---------------- | ------ | ----------------- |
 | Namespace        | Pascal | System.Drawing    |
 | Classe           | Pascal | ArquivoExecutavel |
 | Propriedade      | Pascal | TamanhoArquivo    |
